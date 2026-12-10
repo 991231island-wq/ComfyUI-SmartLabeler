@@ -1,0 +1,2 @@
+# Preserve runtime source bytes used in geometry cache fingerprints.
+* -text

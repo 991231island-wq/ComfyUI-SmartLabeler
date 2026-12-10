@@ -1,0 +1,185 @@
+{
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "a90fb75564ea5ce790c50af37622b463ff7497eb04dc33505ff56f9c8fc6741b",
+      "bytes": 77
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "1e2c83bab1d4633a0c66e076a197db4f6b1f3e109dfeb658b7809334c4190a64",
+      "bytes": 164
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "7331f8b2cb8a7a748d278b1d1a6a3e8d73e169f52a17e995cd87c41ba36efeaf",
+      "bytes": 231
+    },
+    {
+      "path": "alignment.py",
+      "sha256": "e1ecbf3259fe480e7d9f545474d946517df4b3aa716da91e7231621dc294f6d7",
+      "bytes": 4038
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "0fe310c6404e8929aa3b36ff5c3490a34a1e3c480ff7f0dd782b20a939846590",
+      "bytes": 531
+    },
+    {
+      "path": "core/__init__.py",
+      "sha256": "dc9e59a770127b93e100484bc1e8f6626b32aa017d292899529bb5aa98e31921",
+      "bytes": 74
+    },
+    {
+      "path": "core/diagnostic.py",
+      "sha256": "a190f9ca8df2beb523e16d8cbfb6cfe8a743a673256a8bc7eecc930fcee46a11",
+      "bytes": 271
+    },
+    {
+      "path": "core/extract.py",
+      "sha256": "aea9ad565fb84f44d6daf6c5a53fe505ac05f01599afbacc6adc6a97e3cde4ef",
+      "bytes": 204825
+    },
+    {
+      "path": "core/global_repair.py",
+      "sha256": "0e79fd39fc2e9c6aed9a1063a017bfda3a8d2180d8f53776200eaac7197d5d02",
+      "bytes": 54656
+    },
+    {
+      "path": "core/grid.py",
+      "sha256": "b5c0947268ed6d797fdc6cc11f72d6b7419c272b7d0e29874c33d1e0b5ea5d23",
+      "bytes": 19610
+    },
+    {
+      "path": "core/joint_smooth.py",
+      "sha256": "5dc20e4cae91f061ef336d4efa933ce354b4defa8efa68674a254a1fc4741ef7",
+      "bytes": 12102
+    },
+    {
+      "path": "core/joint_spline.py",
+      "sha256": "70b5a3341d3c2fda5932ac4c38416cf8f0f9de37e07561f48469fdca69ac140f",
+      "bytes": 481977
+    },
+    {
+      "path": "core/meridian_trace.py",
+      "sha256": "685a60541679ad9267feb23c2334e7114ca60b260d68b59bb9b14a9565e9f55d",
+      "bytes": 8405
+    },
+    {
+      "path": "core/mesh.py",
+      "sha256": "a4ec3b8846aac09e213ac2b040cb5338cae191a96073e4039a8f21ce69633184",
+      "bytes": 6824
+    },
+    {
+      "path": "core/pipeline.py",
+      "sha256": "8d8c6458fa901b889b88736bdfc3248a24535ec6afe50639b0960002e7b4a3a9",
+      "bytes": 79805
+    },
+    {
+      "path": "core/preview.py",
+      "sha256": "c4a2148c297248eb515167bd7a59e03ab0a323f82b2be0a8c389694c1b229407",
+      "bytes": 69490
+    },
+    {
+      "path": "core/reconstruct.py",
+      "sha256": "dafea152c9d32b5539fc6652225b3c74e45153a30a2fc577157c51332ee46fee",
+      "bytes": 26901
+    },
+    {
+      "path": "core/surface.py",
+      "sha256": "49c2af34f63e52f80f06dae32f0577060b88a81c27b8d7dc2f45be15ca53232f",
+      "bytes": 458480
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "sha256": "fc5c3919e192e71c95ab7a74b76d926552363566f4d94d0cfb57aa0ca922a9f0",
+      "bytes": 2416
+    },
+    {
+      "path": "examples/workflow.json",
+      "sha256": "27d0201390b4c5458c0024176077c77893609be05ed5005fc1c07266aeef5505",
+      "bytes": 8144
+    },
+    {
+      "path": "locales/en/main.json",
+      "sha256": "2996c483f478ada803f9c9f48d6fb49808dc83b7d89415bbfa91c56c9c8c9ab7",
+      "bytes": 3499
+    },
+    {
+      "path": "locales/en/nodeDefs.json",
+      "sha256": "e6d3a98b4b6faa57d28ba9cd74b2ae79867359f64d53723232e2b74820e11421",
+      "bytes": 1587
+    },
+    {
+      "path": "locales/zh/main.json",
+      "sha256": "219f6b934d65f035bd1b892ba505eb9c4ec2957b08c347aac7ced70d7b001e06",
+      "bytes": 3155
+    },
+    {
+      "path": "locales/zh/nodeDefs.json",
+      "sha256": "df05adb121a35b38c743289400e928b77799b8a98ed79092bcc5b1b685641272",
+      "bytes": 1443
+    },
+    {
+      "path": "node.py",
+      "sha256": "57eadbe827349ebf7b54d756bd9995cddbb0dd7e236e3cdf265974d7854b5f2f",
+      "bytes": 8277
+    },
+    {
+      "path": "README.md",
+      "sha256": "22a1aa072373268c97a65b674b6383ebeeb9492042d9a140eef69aeef44fe69a",
+      "bytes": 5826
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "8f9e397e3fb746c2fc1063161ee7afafea93a1b56e427609c38b3dee8993e474",
+      "bytes": 4815
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "df48dfad5d64d39697db17c773f8aaf8a663410c72dbe518b508eeb650f5a024",
+      "bytes": 77
+    },
+    {
+      "path": "runtime.py",
+      "sha256": "37d5162ecde5981fae25dd0e214c831c2f465c17dec445cb92349f12ba728e20",
+      "bytes": 14957
+    },
+    {
+      "path": "server_ext.py",
+      "sha256": "ef4baa5d892d934fb08d5a06890edf726c7af56d3bcd6ca277c3142ed25950bf",
+      "bytes": 7588
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "403a46e36da46a49108e0b7a10187c93eb0e2d6483be1bd45fbbc6c0a653b784",
+      "bytes": 999
+    },
+    {
+      "path": "VERSION.json",
+      "sha256": "0a68ad94562c724be4f3b5aea604f516dd217553806d3b17e709622bcd79c6b5",
+      "bytes": 400
+    },
+    {
+      "path": "web/extension.js",
+      "sha256": "9b2ee9e2747d91e1019b45c584cfdc1a35a00cc4231757e4517d67b868cfa52a",
+      "bytes": 29061
+    },
+    {
+      "path": "web/inline.js",
+      "sha256": "a91dcaedb68c9d8e9770f4b60d16f6e4076c10b431d3b08eee96feaa38b85c4b",
+      "bytes": 50662
+    },
+    {
+      "path": "web/live-surface.js",
+      "sha256": "2aa2aa4fe9804171ea97f6c5cc5688654b04e3f56eabb82505de1c91ec53676b",
+      "bytes": 30462
+    },
+    {
+      "path": "web/scene-state.js",
+      "sha256": "5ff58f8ab556309853a3d7d159dc460fa0f81d9540469112a1d53e2133ed5f16",
+      "bytes": 2408
+    }
+  ]
+}

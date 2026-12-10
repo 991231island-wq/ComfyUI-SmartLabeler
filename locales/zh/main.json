@@ -1,0 +1,59 @@
+{
+  "smartlabeler": {
+    "openPanel": "打开贴标面板",
+    "firstRun": "运行工作流后，会在这里生成当前图片的贴标曲面。",
+    "loading": "正在加载贴标场景…",
+    "ready": "拖动可见标签调整位置，然后确认更新输出。",
+    "serverPreview": "实时 GPU 预览不可用，当前使用服务端预览。",
+    "previewFailed": "预览失败，草稿已保留；请重试或检查服务端日志。",
+    "confirming": "正在更新工作流…",
+    "interrupted": "工作流已中断，当前草稿已保留。",
+    "panelTitle": "SmartLabeler 贴标预览",
+    "horizontal": "水平位置",
+    "vertical": "垂直位置",
+    "size": "标签尺寸",
+    "margin": "边距",
+    "reset": "重置",
+    "cancel": "取消",
+    "confirm": "确认并更新输出",
+    "pendingReview": "建网候选待人工验收。",
+    "status": {
+      "pendingRun": "待运行",
+      "loading": "加载中",
+      "ready": "可调整",
+      "pendingReview": "待验收",
+      "serverPreview": "服务端预览",
+      "confirming": "更新中",
+      "operationFailed": "操作失败"
+    },
+    "help": "拖动标签可调整位置；在标签上滚动可缩放，标签外滚动可缩放画布。滚轮缩放最小为0.40；需要更小尺寸时，可使用下方尺寸滑块。调整后点击确认更新输出。经纬图按原分辨率建网；尺寸不同时按原图高度等比映射并水平居中。",
+    "helpLabel": "贴标操作说明",
+    "instructions": "拖动标签移动，标签上滚轮缩放，确认后更新输出。",
+    "previewing": "预览中。拖动只调整草稿，确认后才更新工作流。",
+    "invalidPlacement": "当前位置不可用：{reason}",
+    "serverFallback": "WebGL 不可用：使用服务端草稿预览；确认仍由服务端输出。",
+    "serverFallbackShort": "WebGL 不可用，已切换服务端草稿预览。",
+    "draftRenderFailed": "草稿渲染失败，请检查服务端日志后重试。",
+    "originalAlt": "作为贴标背景的原图",
+    "previewAlt": "服务端渲染的贴标草稿预览",
+    "reason": {
+      "central_metric_unavailable": "曲面映射不可用",
+      "no_valid_label_placement": "标签超出可贴区域",
+      "bottom_wrap_unavailable": "底边不支持绕贴",
+      "invalid_placement_mode": "贴标模式不可用",
+      "label_visibility_below_minimum": "可见标签区域过小"
+    },
+    "error": {
+      "noScene": "此节点还没有可用网格，请先运行工作流。",
+      "sceneRead": "无法读取贴标场景。",
+      "sceneExpired": "贴标场景已失效，请重新运行节点。",
+      "queueFailed": "工作流排队失败，请检查 ComfyUI 状态后重试。",
+      "previewRefreshFailed": "输出已更新，但交互预览未能刷新。",
+      "inputMismatch": "无法将经纬网格映射到原图尺寸。",
+      "geometryBuild": "无法从这张经纬图建立网格。",
+      "renderFailed": "无法在当前位置渲染标签。",
+      "sceneFailed": "无法准备交互贴标场景。",
+      "unexpected": "贴标面板遇到意外错误。"
+    }
+  }
+}

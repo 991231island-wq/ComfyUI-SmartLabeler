@@ -1,0 +1,20 @@
+{
+  "SmartLabelerApply": {
+    "display_name": "SmartLabeler 交互贴标",
+    "description": "在经纬图原分辨率下建立曲面；与原图尺寸不同也可按高度等比对齐并水平居中，然后贴标并交互调整。",
+    "inputs": {
+      "original_image": {"name": "原图", "tooltip": "接收贴标的干净图像；网格会按图像高度等比映射并水平居中。"},
+      "grid_image": {"name": "经纬图", "tooltip": "用于建立曲面的经纬线证据图；在经纬图原分辨率下建网。"},
+      "label_image": {"name": "标签图", "tooltip": "标签图案；保留 RGBA 透明度。"},
+      "center_u": {"name": "水平位置", "tooltip": "标签中心在曲面水平方向上的参数位置。"},
+      "center_v": {"name": "垂直位置", "tooltip": "标签中心在曲面垂直方向上的参数位置。"},
+      "size": {"name": "尺寸", "tooltip": "标签相对尺寸。"},
+      "margin": {"name": "边距", "tooltip": "标签与可见曲面边界之间的内缩距离。"},
+      "label_mask": {"name": "标签遮罩", "tooltip": "可选 ComfyUI 遮罩；白色区域表示透明。未连接时保留透明 PNG 的 alpha。"}
+    },
+    "outputs": {
+      "0": {"name": "贴标图", "tooltip": "由服务端生成的最终贴标图像。"},
+      "1": {"name": "透明标签层", "tooltip": "与原图同尺寸同位置的RGBA标签层；透明区域不包含商品背景。"}
+    }
+  }
+}

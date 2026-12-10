@@ -1,0 +1,11 @@
+{
+  "name": "ComfyUI-SmartLabeler",
+  "version": "0.1.0",
+  "channel": "experimental-test",
+  "algorithm_revision": "near-line-association-v4",
+  "boundary_preparation_revision": "cold-start-v1",
+  "solver_continuation_revision": "active-set-resume-v1",
+  "alignment_revision": "height-center-v1",
+  "validation_platform": "Windows x64, Python 3.12",
+  "project_license": "not_selected"
+}

@@ -1,0 +1,59 @@
+{
+  "smartlabeler": {
+    "openPanel": "Open labeling panel",
+    "firstRun": "Run the workflow to build this image's placement surface.",
+    "loading": "Loading placement scene…",
+    "ready": "Drag the visible label to place it, then confirm.",
+    "serverPreview": "Live GPU preview is unavailable; using server-rendered previews.",
+    "previewFailed": "Preview failed. The draft is preserved; retry or check the server log.",
+    "confirming": "Updating the workflow…",
+    "interrupted": "Workflow execution was interrupted. Your draft is preserved.",
+    "panelTitle": "SmartLabeler placement preview",
+    "horizontal": "Horizontal position",
+    "vertical": "Vertical position",
+    "size": "Label size",
+    "margin": "Edge margin",
+    "reset": "Reset",
+    "cancel": "Cancel",
+    "confirm": "Confirm and update output",
+    "pendingReview": "Generated geometry is awaiting visual review.",
+    "status": {
+      "pendingRun": "Run workflow",
+      "loading": "Loading",
+      "ready": "Ready to place",
+      "pendingReview": "Review needed",
+      "serverPreview": "Server preview",
+      "confirming": "Updating",
+      "operationFailed": "Action failed"
+    },
+    "help": "Drag the label to move it. Scroll over the label to resize it; scroll elsewhere to zoom the canvas. Wheel resizing stops at 0.40; use the size slider for smaller labels. Confirm to update both outputs. Geometry is built at the grid's native resolution; when sizes differ, it is uniformly mapped to the original image height and centered horizontally.",
+    "helpLabel": "Labeling controls help",
+    "instructions": "Drag label to move. Scroll over label to resize. Confirm to update output.",
+    "previewing": "Previewing. Dragging changes a draft; confirm to update the workflow.",
+    "invalidPlacement": "This placement is unavailable: {reason}",
+    "serverFallback": "WebGL is unavailable. Using server-side draft preview; confirmation still uses the server output.",
+    "serverFallbackShort": "WebGL is unavailable. Switched to server-side draft preview.",
+    "draftRenderFailed": "Draft preview failed. Check the server log and try again.",
+    "originalAlt": "Original image used as the label placement background",
+    "previewAlt": "Server-rendered label placement draft",
+    "reason": {
+      "central_metric_unavailable": "surface mapping is unavailable",
+      "no_valid_label_placement": "the label does not fit the valid surface area",
+      "bottom_wrap_unavailable": "the bottom edge cannot be wrapped",
+      "invalid_placement_mode": "placement mode is unavailable",
+      "label_visibility_below_minimum": "too little of the label is visible"
+    },
+    "error": {
+      "noScene": "No geometry is available for this node yet. Run the workflow first.",
+      "sceneRead": "Could not load the labeling scene.",
+      "sceneExpired": "This labeling scene has expired. Run the node again.",
+      "queueFailed": "Could not queue the workflow. Check the ComfyUI status and try again.",
+      "previewRefreshFailed": "The output was updated, but its interactive preview could not be refreshed.",
+      "inputMismatch": "Could not map the grid geometry to the original image dimensions.",
+      "geometryBuild": "Could not build a grid from this image.",
+      "renderFailed": "Could not render the label at this position.",
+      "sceneFailed": "Could not prepare the interactive labeling scene.",
+      "unexpected": "The labeling panel encountered an unexpected error."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "SmartLabelerApply": {
+    "display_name": "SmartLabeler Interactive Labeling",
+    "description": "Build geometry at the grid image's native resolution. If sizes differ, map it uniformly to the original image height and center it horizontally before interactive labeling.",
+    "inputs": {
+      "original_image": {"name": "Original image", "tooltip": "Clean image that receives the label. The grid is scaled uniformly to this image's height and centered horizontally."},
+      "grid_image": {"name": "Grid image", "tooltip": "Image containing the latitude and longitude evidence; geometry is built at this image's native resolution."},
+      "label_image": {"name": "Label image", "tooltip": "Label artwork. RGBA transparency is preserved."},
+      "center_u": {"name": "Horizontal position", "tooltip": "Label center along the horizontal surface parameter."},
+      "center_v": {"name": "Vertical position", "tooltip": "Label center along the vertical surface parameter."},
+      "size": {"name": "Size", "tooltip": "Relative label size."},
+      "margin": {"name": "Edge margin", "tooltip": "Inset from the visible surface boundary."},
+      "label_mask": {"name": "Label mask", "tooltip": "Optional ComfyUI mask. White areas are transparent; transparent PNG alpha is preserved when no mask is connected."}
+    },
+    "outputs": {
+      "0": {"name": "Labeled image", "tooltip": "Final server-rendered image with the label applied."},
+      "1": {"name": "Transparent label layer", "tooltip": "Same-size, same-position RGBA label layer with transparent background."}
+    }
+  }
+}
