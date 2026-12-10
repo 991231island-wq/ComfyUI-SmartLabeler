@@ -1,10 +1,36 @@
-# ComfyUI SmartLabeler
+# SmartLabeler2 — Surface Labeling Algorithm & ComfyUI Node
 
 [简体中文](README.zh-CN.md) · **0.1.0 experimental test release**
 
-Place a label on a bottle using a clean product image and a corresponding cyan/magenta grid image. Adjust the label directly inside the ComfyUI node, then confirm to produce a composite and an aligned transparent label layer.
+SmartLabeler2 is a grid-to-surface product-labeling algorithm with an integrated ComfyUI node. Its Python core extracts colored meridian and latitude curves from an annotated product image, establishes curve identities and parameters, fits a shared B-spline surface, and maps label artwork onto that surface. The ComfyUI layer supplies clean-image composition, interactive placement and RGB/RGBA outputs.
 
-## Features
+This repository publishes **both the algorithm source and its ComfyUI integration**. It uses image processing and numerical optimization; no model weights or training step are required by the labeling algorithm.
+
+## What is included
+
+| Layer | Role | Main files |
+| --- | --- | --- |
+| Algorithm core | Colored-line extraction, track association, curve correspondence, shared-surface fitting, dense geometry and label mapping | [`core/`](core/) |
+| ComfyUI integration | Tensor/mask conversion, source-bound geometry caching, image-size alignment, scene endpoints, node preview and workflow outputs | `node.py`, `runtime.py`, `alignment.py`, `server_ext.py`, `web/`, `locales/` |
+
+## How the algorithm works
+
+The geometric pipeline turns a colored grid into a reusable two-dimensional surface chart with UV coordinates:
+
+| Stage | Processing | Result |
+| --- | --- | --- |
+| 1. Color evidence | Separate cyan meridians and magenta latitudes; estimate direction and line support | Family-specific pixels and scan intervals |
+| 2. Track identity | Associate intervals across scans using ordered matching and trajectory history; retain ambiguous or merged evidence explicitly | Ordered curve identities and observation provenance |
+| 3. Curves and parameters | Estimate continuous trends, intersections and monotone correspondences along the observed curves | Curves and consistent U/V sample locations |
+| 4. Shared surface | Fit a tensor-product B-spline surface using the configured fitting and smoothing objectives; prepare boundary support and continue with newly detected active constraints | One surface from which both curve families are evaluated |
+| 5. Dense geometry | Sample the surface into cells and check coverage, orientation, correspondence and overlap | Dense mesh, UV data and diagnostics |
+| 6. Label mapping | Apply the circumferential mapping, image alignment, visible-region clipping and actual mesh-bottom policy | Warped label layer and product composite |
+
+This is an image-based surface chart, not recovery of a complete physical 3D bottle. The annotations determine the geometry supplied to the fitter. Smoothing aims to reduce local jitter while retaining the overall trend; the existing corner-bulge and ambiguity limitations remain documented.
+
+Read the [algorithm guide](docs/ALGORITHM.md) for the model, active revisions, source map and a direct Python geometry-building example. The standalone core is a developer-level entry point; the ready-to-use interactive interface is the ComfyUI node.
+
+## ComfyUI interaction
 
 - One `SmartLabelerApply` node with an embedded preview: drag the label to move it and scroll over its content to resize it. Scroll outside the label to zoom the ComfyUI canvas.
 - Three visible controls: horizontal position, vertical position and label size. Changes remain drafts until **Confirm and update output**.
@@ -66,7 +92,7 @@ The mouse-wheel shrink floor is 0.40; the size slider still supports 0.1–1.5. 
 
 The layer includes the renderer's existing 0.92 opacity and visibility clipping. Overlay it directly onto the same original without further scaling. The node shows one interactive preview; downstream Save Image nodes can display their saved outputs.
 
-## Algorithm and validation
+## Active implementation and validation
 
 The algorithm is bundled in `core/`; `node.py`, `runtime.py`, `alignment.py`, `server_ext.py` and `web/` adapt it to ComfyUI. There is no separate algorithm service or model download.
 
